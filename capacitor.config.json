@@ -1,0 +1,6 @@
+{
+  "appId": "es.eljocas.registrorapido",
+  "appName": "Registro rápido",
+  "webDir": "www",
+  "android": { "backgroundColor": "#ffffff" }
+}
